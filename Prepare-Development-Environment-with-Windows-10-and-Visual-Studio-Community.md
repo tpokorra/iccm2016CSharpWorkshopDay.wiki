@@ -4,7 +4,7 @@ You can use the installer tool, which will download everything needed during the
 
 The ISO file is quite a huge download, nearly 6 GB:
 
-    https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx
+https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx
 
 in Section Visual Studio-Downloads, click on Visual Studio 2015; there you can select the language, and iso.
 
