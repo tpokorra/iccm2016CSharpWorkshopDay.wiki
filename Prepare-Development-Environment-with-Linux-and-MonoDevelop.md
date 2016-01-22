@@ -1,4 +1,4 @@
-Use Mono. Xamarin offer packages for the latest Linux packages, at http://www.mono-project.com/download/#download-lin
+Use Mono. Xamarin offer packages for the various Linux distributions, at http://www.mono-project.com/download/#download-lin
 
 You can download MonoDevelop for Linux here: http://www.monodevelop.com/download/
 
